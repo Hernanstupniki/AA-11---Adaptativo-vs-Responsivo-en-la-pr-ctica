@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejemplo Responsivo</title>
+<style>
+  body { margin: 0; font-family: sans-serif; }
+
+  .contenedor {
+    display: flex;
+    flex-direction: column;  
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .caja {
+    background: lightseagreen;
+    padding: 5%;
+    font-size: 2vw;
+    border-radius: 8px;
+  }
+
+  @media (min-width: 769px) {
+    .contenedor { flex-direction: row; }
+    .caja { flex: 1; } 
+  }
+</style>
+</head>
+<body>
+  <div class="contenedor">
+    <div class="caja">Este es un diseño responsivo</div>
+    <div class="caja">Caja 2: el tamaño fluye con el ancho</div>
+    <div class="caja">Caja 3: sin “saltos” de fuente</div>
+    <div class="caja">Caja 4: en móvil apila, en desktop se alinea en fila</div>
+  </div>
+</body>
+</html>
